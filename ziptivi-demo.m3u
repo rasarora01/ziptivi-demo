@@ -1,19 +1,19 @@
 #EXTM3U x-tvg-url=""
-#EXTINF:-1 tvg-id="ztdemo.bbb" tvg-chno="1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Big_buck_bunny_poster_big.jpg" group-title="Demo Channels (CC BY)",Demo 1 - Big Buck Bunny (HLS)
+#EXTINF:-1 tvg-id="ztdemo.bbb" tvg-chno="1" tvg-logo="https://rasarora01.github.io/ziptivi-demo/posters/big-buck-bunny.jpg" group-title="Demo Channels (CC BY)",Demo 1 - Big Buck Bunny (HLS)
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
-#EXTINF:-1 tvg-id="ztdemo.tos" tvg-chno="2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Tos-poster.png" group-title="Demo Channels (CC BY)",Demo 2 - Tears of Steel (HLS)
+#EXTINF:-1 tvg-id="ztdemo.tos" tvg-chno="2" tvg-logo="https://rasarora01.github.io/ziptivi-demo/posters/tears-of-steel.jpg" group-title="Demo Channels (CC BY)",Demo 2 - Tears of Steel (HLS)
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
-#EXTINF:-1 tvg-type="movie" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Big_buck_bunny_poster_big.jpg" group-title="Open Movies (CC BY)",Big Buck Bunny (2008)
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://rasarora01.github.io/ziptivi-demo/posters/big-buck-bunny.jpg" group-title="Open Movies (CC BY)",Big Buck Bunny (2008)
 https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4
-#EXTINF:-1 tvg-type="movie" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e8/Elephants_Dream_s5_both.jpg" group-title="Open Movies (CC BY)",Elephants Dream (2006)
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://rasarora01.github.io/ziptivi-demo/posters/elephants-dream.jpg" group-title="Open Movies (CC BY)",Elephants Dream (2006)
 https://download.blender.org/ED/elephantsdream-720-h264-st-aac.mov
-#EXTINF:-1 tvg-type="movie" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sintel_poster.jpg" group-title="Open Movies (CC BY)",Sintel (2010)
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://rasarora01.github.io/ziptivi-demo/posters/sintel.jpg" group-title="Open Movies (CC BY)",Sintel (2010)
 https://archive.org/download/Sintel/sintel-2048-stereo.mp4
-#EXTINF:-1 tvg-type="movie" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Tos-poster.png" group-title="Open Movies (CC BY)",Tears of Steel (2012)
+#EXTINF:-1 tvg-type="movie" tvg-logo="https://rasarora01.github.io/ziptivi-demo/posters/tears-of-steel.jpg" group-title="Open Movies (CC BY)",Tears of Steel (2012)
 https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
-#EXTINF:-1 tvg-type="series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e8/Elephants_Dream_s5_both.jpg" group-title="Open Series (CC BY)",Blender Open Movies S01E01 Elephants Dream
+#EXTINF:-1 tvg-type="series" tvg-logo="https://rasarora01.github.io/ziptivi-demo/posters/elephants-dream.jpg" group-title="Open Series (CC BY)",Blender Open Movies S01E01 Elephants Dream
 https://archive.org/download/ElephantsDream/ed_hd.mp4
-#EXTINF:-1 tvg-type="series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Big_buck_bunny_poster_big.jpg" group-title="Open Series (CC BY)",Blender Open Movies S01E02 Big Buck Bunny
+#EXTINF:-1 tvg-type="series" tvg-logo="https://rasarora01.github.io/ziptivi-demo/posters/big-buck-bunny.jpg" group-title="Open Series (CC BY)",Blender Open Movies S01E02 Big Buck Bunny
 https://archive.org/download/BigBuckBunny_328/BigBuckBunny_512kb.mp4
-#EXTINF:-1 tvg-type="series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sintel_poster.jpg" group-title="Open Series (CC BY)",Blender Open Movies S01E03 Sintel (trailer)
+#EXTINF:-1 tvg-type="series" tvg-logo="https://rasarora01.github.io/ziptivi-demo/posters/sintel.jpg" group-title="Open Series (CC BY)",Blender Open Movies S01E03 Sintel (trailer)
 https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4

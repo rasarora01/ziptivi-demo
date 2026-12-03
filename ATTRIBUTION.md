@@ -18,3 +18,9 @@ tested. "Blender Open Movies" in Series groups three of the films as episodes so
 independent films, not a real series. No titles were changed other than this grouping.
 
 No account, password, subscription or personal data is contained in or needed for this playlist.
+
+## Artwork copies hosted here (posters/)
+The posters in `posters/` are resized copies (max 600 px, JPEG) of the Wikimedia Commons files listed above, made on
+3 Dec 2026 so TV players can load them quickly. Changes: resized and re-encoded only. Licences unchanged:
+big-buck-bunny.jpg, sintel.jpg, tears-of-steel.jpg — CC BY 3.0 (c) Blender Foundation; elephants-dream.jpg — CC BY 2.5,
+Orange Open Movie Project / Blender Foundation (Ton Roosendaal et al.).
